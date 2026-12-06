@@ -33,13 +33,13 @@ Ironically, the pace of development may not even be hurt much. Over the past yea
 
 As a result of this change, the following has happened today:
 
-* We have pushed a release which removes the Sandstorm for Work paywall. Sandstorm for Work features (like LDAP/SAML integration) are now available to all self-hosted Sandstorm servers at no cost. The product name "Sandstorm for Work" has been retired; there is now only Sandstorm. (Your server should already have received the update. If not, SSH in and type `sudo sandstorm update`. Don't have a server yet? [Install Sandstorm now.](https://sandstorm.io/install))
+* We have pushed a release which removes the Sandstorm for Work paywall. Sandstorm for Work features (like LDAP/SAML integration) are now available to all self-hosted Sandstorm servers at no cost. The product name "Sandstorm for Work" has been retired; there is now only Sandstorm. (Your server should already have received the update. If not, SSH in and type `sudo sandstorm update`. Don't have a server yet? [Install Sandstorm now.](https://sandstorm.org/install))
 
 * We have [open sourced Blackrock](https://github.com/sandstorm-io/blackrock), an alternate back-end for Sandstorm which is able to scale out across a cluster of machines. We have long used this technology to power Sandstorm Oasis, but had hesitated to release it for fear that it would harm our business model. We no longer have a business model to protect, so the code can now be set free.
 
-* We have added the [Sandstorm Technology Roadmap](https://github.com/sandstorm-io/sandstorm/tree/master/roadmap) to the Sandstorm repo, where you can learn about everything Sandstorm has built and plans to build. The roadmap is full of projects and features marked "TODO", so you can see what needs to be built.
+* We have added the [Sandstorm Technology Roadmap](https://github.com/sandstorm-org/sandstorm/tree/dev/roadmap) to the Sandstorm repo, where you can learn about everything Sandstorm has built and plans to build. The roadmap is full of projects and features marked "TODO", so you can see what needs to be built.
 
-* We've written a new [contributing guide with a list of projects you can work on](https://github.com/sandstorm-io/sandstorm/blob/master/CONTRIBUTING.md). See if there's anything that interests you!
+* We've written a new [contributing guide with a list of projects you can work on](https://github.com/sandstorm-org/sandstorm/blob/dev/CONTRIBUTING.md). See if there's anything that interests you!
 
 * No changes are expected to [Sandstorm Oasis](https://oasis.sandstorm.io) nor [Sandcats.io](https://docs.sandstorm.org/en/latest/administering/sandcats/). Both services will continue to operate going forward.
 
@@ -47,7 +47,7 @@ As a result of this change, the following has happened today:
 
 Want to see Sandstorm succeed? Then, contribute!
 
-* If you'd like to help build Sandstorm, sign up on [the sandstorm-dev mailing list](https://groups.io/g/sandstorm-dev-group) and join us on IRC at #sandstorm on Freenode. There is lots to do, from hardcore systems hacking to community organizing to tasks that require nothing but enthusiasm. For ideas on how you can help, check out the [community page](/community) and the [contributing guide](https://github.com/sandstorm-io/sandstorm/blob/master/CONTRIBUTING.md).
+* If you'd like to help build Sandstorm, sign up on [the sandstorm-dev mailing list](https://groups.io/g/sandstorm-dev-group) and join us on IRC at #sandstorm on Freenode. There is lots to do, from hardcore systems hacking to community organizing to tasks that require nothing but enthusiasm. For ideas on how you can help, check out the [community page](/community) and the [contributing guide](https://github.com/sandstorm-org/sandstorm/blob/dev/CONTRIBUTING.md).
 
 * If you have more money than time and would like to support the project financially, the best way to do it is to sign up for a paid account on [Oasis](https://oasis.sandstorm.io).
 

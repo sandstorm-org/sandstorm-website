@@ -59,6 +59,6 @@ Purchasing a feature key also entitles you to priority support. However, we don'
 
 We like to release features early and often -- we push a new release almost every week. What we are announcing today is only the beginning of what we have in store for Sandstorm for Work. Over the coming months, we'll be adding features like group management (to make it easier to share documents with your team), audit logging (keep track of who has been accessing what, for security and compliance purposes), customizable access control policies, and much more.
 
-If you install Sandstorm today, **you'll automatically get these features as they become available** -- your server will automatically update after every weekly release with no action needed on your part. So why not install now and see what you think? Feel free to [file a bug](https://github.com/sandstorm-io/sandstorm/issues) to tell us what you want to see next.
+If you install Sandstorm today, **you'll automatically get these features as they become available** -- your server will automatically update after every weekly release with no action needed on your part. So why not install now and see what you think? Feel free to [file a bug](https://github.com/sandstorm-org/sandstorm/issues) to tell us what you want to see next.
 
 <p style="text-align: center"><a style="display: inline-block; width: 250px; margin: 4px 0;" href="https://demo.sandstorm.io" class="linkbutton">Try a demo »</a> <a style="display: inline-block; width: 250px; margin: 4px 0;" href="/install" class="linkbutton">Install Sandstorm »</a></p>

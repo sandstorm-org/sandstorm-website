@@ -8,7 +8,7 @@ authorUrl: https://github.com/kentonv
 Development of Sandstorm continues! Despite now having a day job, I still spent a lot of my free
 time working on Sandstorm.
 
-This past weekend, [I deleted some of the oldest code in Sandstorm](https://github.com/sandstorm-io/sandstorm/pull/3038). This is the culmination of a few months of work: ever since early September, I have been working to transition the Sandstorm HTTP proxy from JavaScript to C++. This is the code which receives incoming HTTP requests, authenticates them, and forwards them to the appropriate grain (application instance). This low-level, performance-critical systems code.
+This past weekend, [I deleted some of the oldest code in Sandstorm](https://github.com/sandstorm-org/sandstorm/pull/3038). This is the culmination of a few months of work: ever since early September, I have been working to transition the Sandstorm HTTP proxy from JavaScript to C++. This is the code which receives incoming HTTP requests, authenticates them, and forwards them to the appropriate grain (application instance). This low-level, performance-critical systems code.
 
 Historically, HTTP proxying was a duty of Sandstorm's "Shell" server. The Sandstorm Shell is Sandstorm's user interface, an application written on [Meteor](https://meteor.com) and [Node](https://nodejs.org), and is responsible for most of Sandstorm's business logic. Historically, the other major component of Sandstorm has been the "back end", written in C++, responsible for running application containers and managing storage. HTTP proxying was done in the shell mostly because this was the most convenient place, building on Node.js's HTTP library. However, performance (both CPU and memory usage) has been disappointing at best, and [a debugging nightmare at worst](/news/2016-09-30-fiber-bomb-debugging-story).
 
@@ -28,7 +28,7 @@ These changes will roll out in full to self-hosted Sandstorm users on March 11 (
 
 ### Other updates
 
-[Lauri Ojansivu](https://github.com/xet7) has translated the Sandstorm UI to Finnish, and [Benoit Renault](https://github.com/Xia0ben) and [Thierry Pasquier](https://github.com/jeau) have translated the Sandstorm UI to French. This means, along with English, Chinese, and Dutch, Sandstorm now supports five languages. [Learn how to help translate Sandstorm here.](https://github.com/sandstorm-io/sandstorm/blob/master/CONTRIBUTING.md#internationalization-i18n)
+[Lauri Ojansivu](https://github.com/xet7) has translated the Sandstorm UI to Finnish, and [Benoit Renault](https://github.com/Xia0ben) and [Thierry Pasquier](https://github.com/jeau) have translated the Sandstorm UI to French. This means, along with English, Chinese, and Dutch, Sandstorm now supports five languages. [Learn how to help translate Sandstorm here.](https://github.com/sandstorm-org/sandstorm/blob/dev/CONTRIBUTING.md#internationalization-i18n)
 
 ### Next up
 
@@ -41,4 +41,4 @@ Here's some things I want to work on next:
 * Making the top bar less ugly. People complain that Sandstorm's UI is suffocating, especially the black bar across the top. However, Sandstorm's security model requires that we have a place to hang trusted UI bits -- such as the sharing dialog -- that is separate from the app proper. Many apps, though, also have their own top bar with app-specific features, creating a double-top-bar effect. What I'd like to do instead is have a single top bar rendered by Sandstorm, but which can be customized by the app to include app-specific controls as well and to look visually consistent with the rest of the app.
 * Many other things!
 
-Want to get involved? [Join the sandstorm-dev mailing list.](https://groups.io/g/sandstorm-dev-group) and [check out ways to contribute](https://github.com/sandstorm-io/sandstorm/blob/master/CONTRIBUTING.md).
+Want to get involved? [Join the sandstorm-dev mailing list.](https://groups.io/g/sandstorm-dev-group) and [check out ways to contribute](https://github.com/sandstorm-org/sandstorm/blob/dev/CONTRIBUTING.md).

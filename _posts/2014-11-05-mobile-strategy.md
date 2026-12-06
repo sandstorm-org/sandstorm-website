@@ -17,7 +17,7 @@ least now that the Sandstorm shell works well, apps can follow.
 Second, we've implement the ability for applications to export HTTP-based APIs,
 which among other things can be used to allow a mobile client application to
 access a Sandstorm-based server. To learn how to make your own application
-export an API, check out [the documentation](https://github.com/sandstorm-io/sandstorm/wiki/Exporting-HTTP-APIs).
+export an API, check out [the documentation](https://github.com/sandstorm-org/sandstorm/wiki/Exporting-HTTP-APIs).
 
 ### TinyTinyRSS Android app
 

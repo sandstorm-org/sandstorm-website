@@ -31,7 +31,7 @@ learn from efforts like Freedombox, and I was
 impressed to discover that the Sandstorm vision seemed to be ahead of my own 
 thinking. So last summer, I came to the Sandstorm Hackathon (app port-a-thon), 
 and rather than port an app, I added a
-[Vagrantfile](https://github.com/sandstorm-io/sandstorm/blob/master/Vagrantfile)
+[Vagrantfile](https://github.com/sandstorm-org/sandstorm/blob/dev/Vagrantfile)
 to make it easier to port apps to Sandstorm from a Mac. You might have seen me 
 talk about it in the video for the
 [Indiegogo campaign](https://www.indiegogo.com/projects/sandstorm-io-personal-cloud-platform).

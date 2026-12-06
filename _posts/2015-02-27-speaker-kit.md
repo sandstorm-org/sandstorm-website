@@ -7,7 +7,7 @@ authorUrl: https://github.com/paulproteus
 
 Have you been wanting to give a Sandstorm lightning talk, but haven't found time
 to put together slides? To make that easier, I made a
-[speaker kit](https://github.com/sandstorm-io/sandstorm/wiki/Speaker-Kit-Lightning-Talk)!
+[speaker kit](https://github.com/sandstorm-org/sandstorm/wiki/Speaker-Kit-Lightning-Talk)!
 
 It has slides, notes, and advice so you can give a talk that explains the "what"
 and "why" of Sandstorm, and for showcasing an app of your choice on the
@@ -34,7 +34,7 @@ with no config files or environment variables.
 
 ### Get in touch
 
-The [speaker kit](https://github.com/sandstorm-io/sandstorm/wiki/Speaker-Kit-Lightning-Talk)
+The [speaker kit](https://github.com/sandstorm-org/sandstorm/wiki/Speaker-Kit-Lightning-Talk)
 will get you started, and if you want practice, or coaching, or
 help promoting your talk, I'd love to hear from you.
 I also want to send you
