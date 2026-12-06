@@ -15,7 +15,7 @@ However, our business has not succeeded. To date, almost no one has purchased Sa
 
 We attribute this failure to two main problems:
 
-* As a product, Sandstorm is still alpha-quality. As you may know, Sandstorm is pioneering a paradigm shift in the way servers operate, which we call fine-grained containerization. [The benefits of this technology are huge](https://sandstorm.io/how-it-works), but a lot of engineering work is needed to make it work smoothly. Although we've built a working product that many people -- including ourselves -- use for real work every day, many limitations still exist that make Sandstorm feel rough and incomplete compared to alternatives. We know how to fix these problems, but we need more time to do so.
+* As a product, Sandstorm is still alpha-quality. As you may know, Sandstorm is pioneering a paradigm shift in the way servers operate, which we call fine-grained containerization. [The benefits of this technology are huge](/how-it-works), but a lot of engineering work is needed to make it work smoothly. Although we've built a working product that many people -- including ourselves -- use for real work every day, many limitations still exist that make Sandstorm feel rough and incomplete compared to alternatives. We know how to fix these problems, but we need more time to do so.
 
 * We underestimated, in classic fashion, the challenge of enterprise sales. As a company of engineers and geeks, we knew that enterprise sales would be outside of our comfort zone, but we didn't realize just how much work it would be to learn, and how much time we needed to be successful at it. By the end, we were only scratching the surface of how to generate leads and get in the door at big companies; we never managed to do a "real" sales call. In retrospect, we should have hired a business development expert much earlier on. We also should have raised more money and planned for a longer runway.
 
@@ -33,7 +33,7 @@ Ironically, the pace of development may not even be hurt much. Over the past yea
 
 As a result of this change, the following has happened today:
 
-* We have pushed a release which removes the Sandstorm for Work paywall. Sandstorm for Work features (like LDAP/SAML integration) are now available to all self-hosted Sandstorm servers at no cost. The product name "Sandstorm for Work" has been retired; there is now only Sandstorm. (Your server should already have received the update. If not, SSH in and type `sudo sandstorm update`. Don't have a server yet? [Install Sandstorm now.](https://sandstorm.org/install))
+* We have pushed a release which removes the Sandstorm for Work paywall. Sandstorm for Work features (like LDAP/SAML integration) are now available to all self-hosted Sandstorm servers at no cost. The product name "Sandstorm for Work" has been retired; there is now only Sandstorm. (Your server should already have received the update. If not, SSH in and type `sudo sandstorm update`. Don't have a server yet? [Install Sandstorm now.](/install))
 
 * We have [open sourced Blackrock](https://github.com/sandstorm-io/blackrock), an alternate back-end for Sandstorm which is able to scale out across a cluster of machines. We have long used this technology to power Sandstorm Oasis, but had hesitated to release it for fear that it would harm our business model. We no longer have a business model to protect, so the code can now be set free.
 

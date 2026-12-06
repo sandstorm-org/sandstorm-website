@@ -26,7 +26,7 @@ I do not want to shut down Oasis, because I know a lot of people depend on it an
 If you currently have a free account with data on Sandstorm Oasis, you will need to do one of the following:
 
 * Upgrade to a paid plan on Oasis.
-* [Switch to a self-hosted Sandstorm server.](https://sandstorm.io/install) You can transfer your grains from Oasis to the new server by downloading a backup of each grain (down-arrow icon in the top bar when the grain is open) and uploading it to the new server. You won't need to pay Sandstorm anything in this case, but by moving your grains off Oasis, you can help us shut down some servers to save money.
+* [Switch to a self-hosted Sandstorm server.](/install) You can transfer your grains from Oasis to the new server by downloading a backup of each grain (down-arrow icon in the top bar when the grain is open) and uploading it to the new server. You won't need to pay Sandstorm anything in this case, but by moving your grains off Oasis, you can help us shut down some servers to save money.
 * Download your data and extract it manually. Sandstorm grain backups are simple zip files containing all of the data the app stored. The format is different from each app -- it may be a JSON file, a SQLite database, a MongoDB, etc. You may need special tools and knowledge to extract the data, but it's all there.
 * Do nothing. Your data will remain intact and can be downloaded at any time. If you aren't actively using your Oasis account, then you need not take action at this time.
 

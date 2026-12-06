@@ -9,7 +9,7 @@ What app would YOU like to see on Sandstorm?
 
 We'd love to hear from you. From now until the end of the campaign, you can tweet in your favorite apps to our app survey. Just nominate them with a tweet, and they'll make the short-list for the App Committee to consider. For instance: "I'd love to see @joindiaspora on @SandstormIO! http://igg.me/at/sandstorm"
 
-![Example tweet screenshot.](https://sandstorm.io/example-tweet.png)
+![Example tweet screenshot.](/news/images/example-tweet.png)
 
 The apps will be presented in a list to the App Committee with the number of votes (tweets) it received, starting with the most highly requested. The App Committee will then decide what makes sense to work on first.
 

@@ -16,7 +16,7 @@ It also means that Sandstorm can now be installed on Arch Linux, which has histo
 
 So if you previously couldn't install Sandstorm because you were using one of these distros, now you can!
 
-<a class="linkbutton" href="https://sandstorm.io/install">Install Sandstorm now &raquo;</a>
+<a class="linkbutton" href="https://sandstorm.org/install">Install Sandstorm now &raquo;</a>
 
 ### What changed?
 
@@ -44,7 +44,7 @@ Existing Sandstorm users need not take any action. Your servers will continue to
 
 But if you've been held back from installing Sandstorm before because it wouldn't work on your distro, you should try again now!
 
-[Install Sandstorm Standard &raquo;](https://sandstorm.io/install)
+[Install Sandstorm Standard &raquo;](https://sandstorm.org/install)
 
 [Try Sandstorm for Work (supports corporate SSO via LDAP/SAML/AD and organization management features) &raquo;](https://sandstorm.io/get-feature-key)
 

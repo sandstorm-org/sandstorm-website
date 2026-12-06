@@ -76,4 +76,4 @@ All of the examples above will be supported through Sandstorm's "Powerbox" UI. I
 
 We have been laying the groundwork for the Powerbox for some time. The [infrastructure](https://github.com/sandstorm-org/sandstorm/wiki/Security-Practices-Overview#capability-based-usable-security) is ready, and we are now working on giving it a UI. This will happen gradually over the next couple months.
 
-Even without the Powerbox, Sandstorm is highly usable today. [Try the demo](https://demo.sandstorm.io) or [install your own (it's open source)](https://sandstorm.org/install/).
+Even without the Powerbox, Sandstorm is highly usable today. [Try the demo](https://demo.sandstorm.io) or [install your own (it's open source)](/install/).

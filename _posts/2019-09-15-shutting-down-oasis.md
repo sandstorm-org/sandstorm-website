@@ -13,7 +13,7 @@ On December 31st, 2019, Sandstorm's paid hosting service, Sandstorm Oasis, will 
 
 ## It's time to go Self-Hosted
 
-If you're an Oasis user, fear not! You can keep using Sandstorm [on your own server](https://sandstorm.io/install), and you can easily [transfer all your Oasis data](https://oasis.sandstorm.io/transfers) to it.
+If you're an Oasis user, fear not! You can keep using Sandstorm [on your own server](/install), and you can easily [transfer all your Oasis data](https://oasis.sandstorm.io/transfers) to it.
 
 Indeed, today, there's almost no reason to prefer Oasis over a self-hosted Sandstorm server. Consider:
 
@@ -30,7 +30,7 @@ Then follow the on-screen directions to specify a destination server, review the
 
 To recap:
 
-1. [Set up your own self-hosted Sandstorm server now »](https://sandstorm.io/install)
+1. [Set up your own self-hosted Sandstorm server now »](/install)
 2. [Transfer your grains from Oasis »](https://oasis.sandstorm.io/transfers)
 
 ## Why shut down Oasis?

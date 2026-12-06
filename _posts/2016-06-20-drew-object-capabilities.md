@@ -14,7 +14,7 @@ Watch the full talk here:
 
 To see the slides: [http://zarvox.org/pycon2016-talk](http://zarvox.org/pycon2016-talk)
 
-To read more about capability-based security: [https://sandstorm.io/how-it-works#capabilities](https://sandstorm.io/how-it-works#capabilities)
+To read more about capability-based security: [https://sandstorm.org/how-it-works#capabilities](https://sandstorm.org/how-it-works#capabilities)
 
 To read more on Cap'n Proto: [https://capnproto.org/](https://capnproto.org/) 
 

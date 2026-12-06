@@ -59,7 +59,7 @@ function onInstallMouseDown() {
   window.sandstormTracker && window.sandstormTracker.trackClick("curl-pipe-bash");
 }
 </script>
-      <pre onmousedown="onInstallMouseDown();">curl https://install.sandstorm.io | bash</pre>
+      <pre onmousedown="onInstallMouseDown();">curl https://install.sandstorm.org | bash</pre>
 
       <p>The installer will offer you free dynamic DNS and valid HTTPS via <a href="https://sandcats.io">sandcats.io</a>,
         a service maintained by the Sandstorm development team.
@@ -142,7 +142,7 @@ function onInstallMouseDown() {
     span.textContent = "the project website";
 
     a = document.getElementById('js-replace-homepage-url');
-    a.href = 'https://sandstorm.io/';
+    a.href = 'https://sandstorm.org/';
 
     if (hash != "demo") {
       // Then update the app name, too.

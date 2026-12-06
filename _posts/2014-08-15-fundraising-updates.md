@@ -17,7 +17,7 @@ Finally, don't forget that when you share our campaign with your friends, you sh
 
 ### Corporate Sponsorships
 
-<div><div style="float: right; margin: 32px;"><a href="http://draw.io"><img src="https://sandstorm.io/thirdparty/draw.io-logo.png" alt="draw.io logo"></a></div></div>
+<div><div style="float: right; margin: 32px;"><a href="http://draw.io"><img src="/thirdparty/draw.io-logo.png" alt="draw.io logo"></a></div></div>
 
 We have our first corporate sponsor: [draw.io](http://draw.io).
 

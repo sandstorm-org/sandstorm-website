@@ -11,11 +11,11 @@ With either of these apps, you can host a Git repository on a Sandstorm server, 
 
 The first app is a simple wrapper around [GitWeb](http://git-scm.com/docs/gitweb), the minimalist Perl CGI script that comes bundled with Git.
 
-[![Gitweb](https://sandstorm.io/gitweb-small.png)](https://sandstorm.io/gitweb.png)
+[![Gitweb](/news/images/gitweb-small.png)](/news/images/gitweb.png)
 
 The second is a port of [GitLab](https://about.gitlab.com), a sophisticated Ruby on Rails app whose features include an issue tracker, a wiki, and an editor that allows you to compose and submit commits entirely from a web interface.
 
-[![Gitlab](https://sandstorm.io/gitlab-small.png)](https://sandstorm.io/gitlab.png)
+[![Gitlab](/news/images/gitlab-small.png)](/news/images/gitlab.png)
 
 Both apps can now be found on the Sandstorm app list. If you don't have your own server already, [try the demo](https://demo.sandstorm.io).
 
