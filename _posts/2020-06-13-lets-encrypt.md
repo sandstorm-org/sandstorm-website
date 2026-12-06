@@ -41,8 +41,8 @@ However, at present, initial setup is difficult, because of the chicken-and-egg 
 
 Currently, there are two major problems with setting up Sandstorm TLS on your own domain:
 
-1. The UI is very bad. I am a terrible designer, and I didn't have much time to work on it. Especially bad is the fact that to configure any DNS plugin, currently, you need to enter a JSON blob into a textarea, where the JSON blob's format is different for every plugin and documented in their respective READMEs as a JavaScript method parameter (not even JSON)... Only experienced programmers could possibly understand what to do. We should make the UI better. [See issue #3300.](https://github.com/sandstorm-io/sandstorm/issues/3300)
-2. There is a chicken-and-egg problem at install time, as the current UI to configure TLS is accessed over HTTP -- which implies that you already need a TLS certificate for it to be secure. We need a CLI configuration option as an alternative. [See issue #3367.](https://github.com/sandstorm-io/sandstorm/issues/3367)
+1. The UI is very bad. I am a terrible designer, and I didn't have much time to work on it. Especially bad is the fact that to configure any DNS plugin, currently, you need to enter a JSON blob into a textarea, where the JSON blob's format is different for every plugin and documented in their respective READMEs as a JavaScript method parameter (not even JSON)... Only experienced programmers could possibly understand what to do. We should make the UI better. [See issue #3300.](https://github.com/sandstorm-org/sandstorm/issues/3300)
+2. There is a chicken-and-egg problem at install time, as the current UI to configure TLS is accessed over HTTP -- which implies that you already need a TLS certificate for it to be secure. We need a CLI configuration option as an alternative. [See issue #3367.](https://github.com/sandstorm-org/sandstorm/issues/3367)
 
 If you'd like to help implement either of these, click on the issue links above and comment!
 

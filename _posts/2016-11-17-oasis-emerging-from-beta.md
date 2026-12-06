@@ -36,7 +36,7 @@ Here are just some of the things we've changed since Oasis was launched:
 * With the help of our developer community, doubled the number of apps available on Sandstorm.
 * Improved onboarding for new users with tutorial hints.
 * Performance, scalability, and stability improvements.
-* [Much more.](https://github.com/sandstorm-io/sandstorm/blob/master/CHANGELOG.md)
+* [Much more.](https://github.com/sandstorm-org/sandstorm/blob/dev/CHANGELOG.md)
 
 We've so far kept Oasis labeled "beta", mostly because, as engineers, we always feel like there's so much more to do. But, that will always be true -- no good software project is ever "done". With Oasis being used for so much real work, the time has come to remove the "beta" label.
 

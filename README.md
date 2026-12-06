@@ -10,7 +10,7 @@ This repository is deployed with [Cloudflare Pages](https://pages.cloudflare.com
 
 When checking out this repository, make sure to use `--recursive` to get submodules!
 
-    git clone --recursive git@github.com:sandstorm-io/sandstorm-website.git
+    git clone --recursive git@github.com:sandstorm-org/sandstorm-website.git
 
 If you forgot to do that, you can recover with this command.
 

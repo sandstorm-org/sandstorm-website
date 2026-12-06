@@ -31,7 +31,7 @@ We did not anticipate this feature and assumed that Nodemailer would fail to sen
 
 **Severity:** Moderate **if** Sandstorm is configured with an organization defined by e-mail domain. If you do not define an organization, or if you define it by LDAP, SAML, or G Suite domain, then we do not believe this bug can be meaningfully exploited.
 
-**Fix:** Sandstorm now performs its own validation of addresses to ensure, among other things, that no separator characters are accepted and only one @-sign is allowed. Fixed in commit [37bd9a7](https://github.com/sandstorm-io/sandstorm/commit/37bd9a7f4eb776cdc2d3615f0bfea1254b66f59d).
+**Fix:** Sandstorm now performs its own validation of addresses to ensure, among other things, that no separator characters are accepted and only one @-sign is allowed. Fixed in commit [37bd9a7](https://github.com/sandstorm-org/sandstorm/commit/37bd9a7f4eb776cdc2d3615f0bfea1254b66f59d).
 
 #### 2. Insufficient path validation when building ZIP backups
 
@@ -46,7 +46,7 @@ As a result of this, a user could create a grain containing an empty directory n
 
 **Severity:** Low. An attacker who has full user status (permission to create grains) can read files located in the server's `/etc` and `/run` directories that are set world-readable (or specifically readable to the Sandstorm service account). No other host system directories are exposed. Usually, any files under `/etc` that contain sensitive secrets would be hidden from all users except root, hence would not be readable by Sandstorm nor by the attacker.
 
-**Fix:** We have fixed the validation of filenames so that newlines are never permitted, and we have enhanced the zip sandbox to use a whitelist of top-level directories rather than a blacklist. Fixed in commits [4ea8df7](https://github.com/sandstorm-io/sandstorm/commit/4ea8df7403381d9b657b121b3c98d8081b27414d) and [6e8572e](https://github.com/sandstorm-io/sandstorm/commit/6e8572ea8bb56d0216bb1b410e5040edc051b120).
+**Fix:** We have fixed the validation of filenames so that newlines are never permitted, and we have enhanced the zip sandbox to use a whitelist of top-level directories rather than a blacklist. Fixed in commits [4ea8df7](https://github.com/sandstorm-org/sandstorm/commit/4ea8df7403381d9b657b121b3c98d8081b27414d) and [6e8572e](https://github.com/sandstorm-org/sandstorm/commit/6e8572ea8bb56d0216bb1b410e5040edc051b120).
 
 #### 3. Server-side request forgery
 
@@ -56,7 +56,7 @@ This is a problem if unprotected services are exposed to the Sandstorm server *a
 
 **Severity:** High **if** unprotected HTTP services are visible to the Sandstorm server *and* you have invited users to your server who should not be trusted to access those services. Otherwise, low. Sandstorm itself does not expose any unprotected services to localhost, so some other service must be running locally to cause a problem. Only HTTP requests are possible.
 
-**Fix:** Sandstorm now allows the server admin to configure an IP address blacklist. User-initiated requests will not be allowed from these addresses. By default, standard private network address ranges are blacklisted. Annoyingly, this "fix" is likely to break some servers who use private app indexes, but avoiding such breakage would mean leaving others vulnerable. Admins will need to update their blacklists accordingly. Fixed in commit [164997f](https://github.com/sandstorm-io/sandstorm/commit/164997fb958effbc90c5328c166706280a84aaa1).
+**Fix:** Sandstorm now allows the server admin to configure an IP address blacklist. User-initiated requests will not be allowed from these addresses. By default, standard private network address ranges are blacklisted. Annoyingly, this "fix" is likely to break some servers who use private app indexes, but avoiding such breakage would mean leaving others vulnerable. Admins will need to update their blacklists accordingly. Fixed in commit [164997f](https://github.com/sandstorm-org/sandstorm/commit/164997fb958effbc90c5328c166706280a84aaa1).
 
 #### 4. Failure to mitigate Linux kernel CVE-2017-6074
 
@@ -66,7 +66,7 @@ A recent Linux kernel bug could allow a malicious app to cause a kernel panic or
 
 **Severity:** High if you permit users you don't trust to install apps on your server, or commonly install apps from untrustworthy sources, and you do not keep your kernel up-to-date.
 
-**Fix:** Sandstorm's seccomp filter has been updated to prohibit the creation of DCCP sockets. Fixed in commit [34749f9](https://github.com/sandstorm-io/sandstorm/commit/34749f9c0141a89680860b15433e8ac9dbdbbb62).
+**Fix:** Sandstorm's seccomp filter has been updated to prohibit the creation of DCCP sockets. Fixed in commit [34749f9](https://github.com/sandstorm-org/sandstorm/commit/34749f9c0141a89680860b15433e8ac9dbdbbb62).
 
 ### Conclusion
 

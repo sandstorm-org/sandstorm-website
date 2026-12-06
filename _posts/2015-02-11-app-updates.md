@@ -19,7 +19,7 @@ or communicate with a mobile app.
 The process of porting an app to Sandstorm has also become better-documented
 and more reliable.
 The
-[Porting Guide](https://github.com/sandstorm-io/sandstorm/wiki/Porting-Guide)
+[Porting Guide](https://github.com/sandstorm-org/sandstorm/wiki/Porting-Guide)
 contains our collected wisdom on making an app work great under Sandstorm,
 including framework-specific advice to streamline the porting process.
 It mentions the tool that Kenton wrote last year --
@@ -60,11 +60,11 @@ of changes.
 
 * GitLab, updated by David. Kept same upstream version. Improved startup time. Fixed to
 account for
-[new Sandstorm support for Content-Encoding header](https://github.com/sandstorm-io/sandstorm/pull/229).
+[new Sandstorm support for Content-Encoding header](https://github.com/sandstorm-org/sandstorm/pull/229).
 Added per-startup session secrets.
 
 * GitWeb, updated by David. Kept same upstream version. Fixed to account for
-[new Sandstorm support for Content-Encoding header](https://github.com/sandstorm-io/sandstorm/pull/229).
+[new Sandstorm support for Content-Encoding header](https://github.com/sandstorm-org/sandstorm/pull/229).
 
 * Groove Basin, updated by David from upstream v1.4.0 to v1.5.0.
 See [Groove Basin's CHANGELOG](https://github.com/andrewrk/groovebasin/blob/master/CHANGELOG.md).

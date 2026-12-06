@@ -6,7 +6,7 @@ authorUrl: https://github.com/kentonv
 ---
 
 Today's release is a pleasant surprise even to us. Last week, a Sandstorm
-fan, [Jake Weisz](https://plus.google.com/+JakeWeisz), e-mailed me out of the
+fan, [Jacob Weisz](https://github.com/ocdtrekkie), e-mailed me out of the
 blue to tell me he had ported [EtherCalc](http://ethercalc.net), an online
 collaborative spreadsheet editor, to Sandstorm.
 
@@ -21,7 +21,7 @@ Free Software.
 Jake professes to have had no idea what he was doing. "I have never even seen
 Node.js before, I don't even know JavaScript, and I have only a passing
 familiarity with using Linux." Yet, by just following the
-[porting guide](https://github.com/sandstorm-io/sandstorm/wiki/Porting-Guide),
+[porting guide](https://github.com/sandstorm-org/sandstorm/wiki/Porting-Guide),
 he managed to port an app. Jake attributes this to EtherCalc's simple and
 elegant design: "The way it was already designed, it was incredibly easy to
 port to Sandstorm. I think I changed three or four lines of code tops to

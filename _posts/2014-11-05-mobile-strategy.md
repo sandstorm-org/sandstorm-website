@@ -12,12 +12,12 @@ before the UI was mostly unusable on mobile, now you should be able to get
 around reasonably well. Not all of our apps are optimized for mobile, but at
 least now that the Sandstorm shell works well, apps can follow.
 
-<div style="background-color: #ddd; padding: 10px;"><img src="https://sandstorm.io/mobile1.png" style="width: 48%">&nbsp;<img src="https://sandstorm.io/mobile2.png" style="width: 48%; float:right;"></div>
+<div style="background-color: #ddd; padding: 10px;"><img src="/news/images/mobile1.png" style="width: 48%">&nbsp;<img src="/news/images/mobile2.png" style="width: 48%; float:right;"></div>
 
 Second, we've implement the ability for applications to export HTTP-based APIs,
 which among other things can be used to allow a mobile client application to
 access a Sandstorm-based server. To learn how to make your own application
-export an API, check out [the documentation](https://github.com/sandstorm-io/sandstorm/wiki/Exporting-HTTP-APIs).
+export an API, check out [the documentation](https://github.com/sandstorm-org/sandstorm/wiki/Exporting-HTTP-APIs).
 
 ### TinyTinyRSS Android app
 
@@ -37,7 +37,7 @@ those people who purchased seats on the app committee during our Indiegogo
 campaign have been voting on the next apps for us to port. So far, they have
 chosen Gitlab and Diaspora.
 
-<img src="https://sandstorm.io/gitlab-diaspora.png" style="width: 100%">
+<img src="/news/images/gitlab-diaspora.png" style="width: 100%">
 
 Want to follow the action? Visit the
 [app committee group](https://groups.google.com/group/sandstorm-app-committee).

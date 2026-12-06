@@ -13,7 +13,7 @@ All pre-order customers will enjoy free access to the beta once it's ready, and 
 
 <div><div style="text-align: center; width: 100%;"><img src="/news/images/sandcat_stickers_row.png" width="670"><br><div style="font-style: italic; font-size: 80%;">Sand cat stickers by N&eacute;na Nguy&#7877;n</div></div></div>
 
-Of course, you don't need to use our managed hosting. You can always run Sandstorm on your own Linux box, using only [open source code](https://github.com/sandstorm-io/sandstorm). We provide managed hosting so that those who don't know how to run their own server -- or just don't have the time -- have a way to run Sandstorm.
+Of course, you don't need to use our managed hosting. You can always run Sandstorm on your own Linux box, using only [open source code](https://github.com/sandstorm-org/sandstorm). We provide managed hosting so that those who don't know how to run their own server -- or just don't have the time -- have a way to run Sandstorm.
 
 Whether or not you have any questions or feedback, come hang out with everybody in #sandstorm on freenode IRC!
 

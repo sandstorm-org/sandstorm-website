@@ -20,8 +20,8 @@
             "url": "https://sandstorm.org"
         },
         "repositoryUrl": {
-            "url": "https://github.com/sandstorm-io/sandstorm",
-            "wellKnown": "https://github.com/sandstorm-io/sandstorm/blob/master/.well-known/funding-manifest-urls"
+            "url": "https://github.com/sandstorm-org/sandstorm",
+            "wellKnown": "https://github.com/sandstorm-org/sandstorm/blob/dev/.well-known/funding-manifest-urls"
         },
         "licenses": ["spdx:Apache-2.0"],
         "tags": ["privacy", "security", "decentralized", "selfhosting", "server", "containerization"]
@@ -36,16 +36,6 @@
         }],
 
         "plans": [{
-            "guid": "upgrade-and-fork",
-            "status": "active",
-            "name": "Release fork with updates",
-            "description": "Since moving to a community-run organization, we have been preparing to complete a major database migration and dependency upgrade which should help secure and support our users for the next several years. We've identified a domain expert to handle this work at an extremely reasonable rate, but are short on funding to complete the project.",
-            "amount": 7000,
-            "currency": "USD",
-            "frequency": "one-time",
-            "channels": ["opencollective"]
-        },
-        {
             "guid": "infrastructure",
             "status": "active",
             "name": "Community infrastructure",

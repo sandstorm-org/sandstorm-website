@@ -21,7 +21,7 @@ Follow the on-screen directions and you'll be up and running in seconds.  No
 need to build code nor edit config files.  In fact, your Sandstorm installation
 will even (if you choose) automatically keep itself updated, so you never
 have to deal with it again.  (Of course, you can still get the
-[full source code on Github](https://github.com/sandstorm-io/sandstorm) if you prefer.)
+[full source code on GitHub](https://github.com/sandstorm-org/sandstorm) if you prefer.)
 
 Of course, not everybody has a Linux server lying around, or wants their cloud
 apps hosted off their home internet connection, or wants to pay the typical

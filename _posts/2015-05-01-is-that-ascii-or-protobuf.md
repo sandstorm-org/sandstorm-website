@@ -90,7 +90,7 @@ Similarly, X.509 certificates have the "extended key usage" extension to specify
 
 Another line of thought says simply: "Don't use signatures for anything except signing certificates." Indeed, signing email is arguably a bad idea: it means that not only can the recipient verify that it came from you, but the recipient can prove to _other people_ that you wrote the message, which is perhaps not what you really wanted. Similarly, when you log into a server, you probably don't want that server to be able to prove to the rest of the world that you logged in (as SSH servers currently can do!). What you probably really wanted is a zero-knowledge authentication system where only the recipient can know for sure that the message came from you (which can be built on, for example, key agreement protocols).
 
-In any case, when Sandstorm implements [authentication based on public keys](https://github.com/sandstorm-io/sandstorm/issues/220), it will probably not be based on signatures. But, we still have more research to do here.
+In any case, when Sandstorm implements [authentication based on public keys](https://github.com/sandstorm-org/sandstorm/issues/220), it will probably not be based on signatures. But, we still have more research to do here.
 
 *Thanks to Ryan Sleevi, Tony Arcieri, and Glenn Willen for providing [pointers and insights](https://plus.google.com/+KentonVarda/posts/J3vcacmUUc1) that went into writing this article. However, any misunderstandings of cryptography are strictly my own.*
 

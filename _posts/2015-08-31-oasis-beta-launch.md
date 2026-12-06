@@ -23,7 +23,7 @@ Some might ask: Doesn't managed hosting go against Sandstorm's goal of decentral
 
 ## Updates for Self-hosters
 
-Today's launch includes a HUGE update to our user interface. So much has changed that it would be futile to try to describe it; you should [just try it](https://demo.sandstorm.io). We have, of course, pushed all these changes to our self-hosted users too. Some of you have even been following our [Github repo](https://github.com/sandstorm-io/sandstorm) and IRC and helping us test these features early -- thanks! For everyone else, run `sudo sandstorm update` to update now, or wait for the auto-update by the end of today. Don't have a server yet? [Install Sandstorm on Linux now &#187;](/install)
+Today's launch includes a HUGE update to our user interface. So much has changed that it would be futile to try to describe it; you should [just try it](https://demo.sandstorm.io). We have, of course, pushed all these changes to our self-hosted users too. Some of you have even been following our [Github repo](https://github.com/sandstorm-org/sandstorm) and IRC and helping us test these features early -- thanks! For everyone else, run `sudo sandstorm update` to update now, or wait for the auto-update by the end of today. Don't have a server yet? [Install Sandstorm on Linux now &#187;](/install)
 
 ## Also New: The App Market
 

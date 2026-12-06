@@ -35,7 +35,7 @@ to the world.
 uploading and sharing app he is building using [Go](https://golang.org/). The app
 looks sharp and he expects it's almost ready for release. He remarked that it
 has a 3MB package file, and that could shrink further as he works on implementing
-replacing [sandstorm-http-bridge](https://github.com/sandstorm-io/sandstorm/blob/master/src/sandstorm/sandstorm-http-bridge.c%2B%2B)
+replacing [sandstorm-http-bridge](https://github.com/sandstorm-org/sandstorm/blob/dev/src/sandstorm/sandstorm-http-bridge.c%2B%2B)
 with new code using his support for [Cap'n Proto RPC in Go](https://github.com/zombiezen/go-capnproto).
 
 My personal thanks go out to

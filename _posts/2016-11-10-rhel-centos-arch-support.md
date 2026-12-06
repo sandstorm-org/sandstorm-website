@@ -16,7 +16,7 @@ It also means that Sandstorm can now be installed on Arch Linux, which has histo
 
 So if you previously couldn't install Sandstorm because you were using one of these distros, now you can!
 
-<a class="linkbutton" href="https://sandstorm.io/install">Install Sandstorm now &raquo;</a>
+<a class="linkbutton" href="https://sandstorm.org/install">Install Sandstorm now &raquo;</a>
 
 ### What changed?
 
@@ -34,7 +34,7 @@ But a couple weeks ago, I realized suddenly that a different idea would work. Th
 
 Because of this design, it turned out to be relatively easy to pass superuser privileges down through the back-end, while still keeping them away from the web server. Specifically, the back-end can execute with its _effective_ UID set to a normal user account, but its _real_ UID being root. Then, when it comes time to start a sandbox, it can promote itself back to root to do the work.
 
-This turned out to take only a couple hours to [implement](https://github.com/sandstorm-io/sandstorm/pull/2644). In retrospect, the design seems obvious, and I wish I'd thought of it sooner!
+This turned out to take only a couple hours to [implement](https://github.com/sandstorm-org/sandstorm/pull/2644). In retrospect, the design seems obvious, and I wish I'd thought of it sooner!
 
 There is a minor downside: If a vulnerability allows an attacker to cause the back-end to execute arbitrary code, that code could claim the superuser privileges, whereas before it would be limited to the Sandstorm server UID. This risk is probably small because the back-end is a relatively simple program that only speaks directly to other trusted programs (although it speaks indirectly to potentially-malicious actors). Nevertheless, if user namespaces are available, then Sandstorm will avoid handing root privileges to the back-end at all, continuing to operate as it did historically.
 
@@ -44,7 +44,7 @@ Existing Sandstorm users need not take any action. Your servers will continue to
 
 But if you've been held back from installing Sandstorm before because it wouldn't work on your distro, you should try again now!
 
-[Install Sandstorm Standard &raquo;](https://sandstorm.io/install)
+[Install Sandstorm Standard &raquo;](https://sandstorm.org/install)
 
 [Try Sandstorm for Work (supports corporate SSO via LDAP/SAML/AD and organization management features) &raquo;](https://sandstorm.io/get-feature-key)
 

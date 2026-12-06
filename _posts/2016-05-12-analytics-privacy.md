@@ -47,7 +47,7 @@ To get past this Catch-22, [Drew Fisher](https://github.com/zarvox) built a new 
 
 ### When to make IP addresses available
 
-Another obstacle was IP addresses. Piwik needs to know the IP address of visitors so it can create a visual map to show website operators where in the world their visitors come from.  However, we didn't want every Sandstorm app to be able to collect this data without user intervention. Drew added a [way for client-side Javascript to optionally share the user's IP address](https://github.com/sandstorm-io/sandstorm/blob/432be37489b210b19d9677f29befcd5c910a0f76/src/sandstorm/api-session.capnp#L28), while keeping the defaults safe. I'll quote him here:
+Another obstacle was IP addresses. Piwik needs to know the IP address of visitors so it can create a visual map to show website operators where in the world their visitors come from.  However, we didn't want every Sandstorm app to be able to collect this data without user intervention. Drew added a [way for client-side Javascript to optionally share the user's IP address](https://github.com/sandstorm-org/sandstorm/blob/432be37489b210b19d9677f29befcd5c910a0f76/src/sandstorm/api-session.capnp#L28), while keeping the defaults safe. I'll quote him here:
 
 <blockquote class="notbig">
 Normally, we strip the remote address from requests, since most applications shouldn't need it.  However, for those that benefit from it (like analytics), clients can opt into passing their IP on to the backend by adding an "X-Sandstorm-Passthrough: address" header to their request.  This would be a privacy leak for WebSession, since the grain can give the client scripts which would send the header, but ApiSession requires a user action, so it's safe here.
