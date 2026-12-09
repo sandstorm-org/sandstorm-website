@@ -5,6 +5,8 @@ author: Kenton Varda
 authorUrl: https://github.com/kentonv
 ---
 
+**Updated note: Sandstorm Oasis is no longer available. You can host your own version of Sandstorm.**
+
 Sandstorm is about making it easy to run a personal server. But we also offer [Sandstorm Oasis](https://oasis.sandstorm.io), a service which runs your Sandstorm server for you.
 
 Contradiction?

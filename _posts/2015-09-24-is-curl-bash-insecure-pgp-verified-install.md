@@ -7,7 +7,7 @@ authorUrl: https://github.com/kentonv
 
 Since the early days of Sandstorm, we have offered the following mechanism for installing it:
 
-    curl https://install.sandstorm.io | bash
+    curl https://install.sandstorm.org | bash
 
 As it turns out, a lot of people object to `curl|bash`. In fact, some people object *very strongly* to it, going so far as to scoff publicly at how obviously terrible it is and smugly proclaim that they dismissed our entire project when they saw this line. Usually, the loudest objectors claim that `curl|bash` is bad for security.
 
@@ -46,7 +46,7 @@ Recently, though, a fairly plausible option has emerged: [Keybase.io](https://ke
 `curl|bash` is not pretty, and people have raised some legitimate non-security-related concerns about it:
 
 * If the connection dies mid-line, bash will execute the incomplete line -- however, this can be mitigated by wrapping the whole script in a bash function executed on the last line, as we do. (This is actually arguably a security concern if an attacker can induce a disconnect at a chosen point, but in any case it doesn't apply to our script.)
-* Although almost all package managers allow packages to run arbitrary install-time scripts (often as root), it is far more likely that a wholly hand-rolled install script will be sloppy and harm the system. In the case of Sandstorm, we have taken care to avoid interfering with your system in any way -- in fact, Sandstorm self-containerizes in its own chroot under /opt/sandstorm, meaning that for the most part it does not touch the rest of your system at all. [See comments at the top of the script for more details.](https://install.sandstorm.io)
+* Although almost all package managers allow packages to run arbitrary install-time scripts (often as root), it is far more likely that a wholly hand-rolled install script will be sloppy and harm the system. In the case of Sandstorm, we have taken care to avoid interfering with your system in any way -- in fact, Sandstorm self-containerizes in its own chroot under /opt/sandstorm, meaning that for the most part it does not touch the rest of your system at all. [See comments at the top of the script for more details.](https://install.sandstorm.org)
 * Installing software not managed by the distro's package manager can be inconvenient for system administrators, especially those who are deeply familiar with the inner workings of their distro.
 
 On these concerns: We hear you.

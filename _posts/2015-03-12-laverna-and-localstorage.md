@@ -11,7 +11,7 @@ From the Laverna devs:
 
 > Laverna is a JavaScript note-taking web application with a Markdown editor and encryption support. It's built to be an open source alternative to Evernote.
 
-Laverna is a fully [client side app](https://github.com/sandstorm-org/sandstorm/wiki/Pure-client-apps) and typically stores all its data in IndexedDB/localStorage. In the case of the Sandstorm package, we configure the app to use localStorage and mirror any updates to localStorage to disk using a simple REST backend. On app start, we query the backend, and restore all the keys to localStorage.
+Laverna is a fully [client side app](https://docs.sandstorm.org/en/latest/developing/raw-pure-client-apps/) and typically stores all its data in IndexedDB/localStorage. In the case of the Sandstorm package, we configure the app to use localStorage and mirror any updates to localStorage to disk using a simple REST backend. On app start, we query the backend, and restore all the keys to localStorage.
 
 Unfortunately (or maybe fortunately), there's no way to monkey-patch the built-in localStorage to support this since it allows you to set keys by doing normal property access, ie. with `localStorage.KEY` or `localStorage[KEY]`. Javascript provides no way to shim over that, at least until [ES6 proxies](https://github.com/lukehoban/es6features#proxies) are widely implemented. 
 

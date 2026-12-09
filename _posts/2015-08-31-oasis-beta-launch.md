@@ -5,6 +5,8 @@ author: Kenton Varda
 authorUrl: https://github.com/kentonv
 ---
 
+**Updated note: Sandstorm Oasis is no longer available. You can host your own version of Sandstorm.**
+
 <a href="https://apps.sandstorm.org"><img src="/news/images/newui.png" width="600"></a>
 
 <a class="linkbutton" href="https://apps.sandstorm.org">Try The App Market Now &#187;</a>

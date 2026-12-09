@@ -21,7 +21,7 @@ Free Software.
 Jake professes to have had no idea what he was doing. "I have never even seen
 Node.js before, I don't even know JavaScript, and I have only a passing
 familiarity with using Linux." Yet, by just following the
-[porting guide](https://github.com/sandstorm-org/sandstorm/wiki/Porting-Guide),
+[porting guide](https://docs.sandstorm.org/en/latest/developing/raw-packaging-guide/),
 he managed to port an app. Jake attributes this to EtherCalc's simple and
 elegant design: "The way it was already designed, it was incredibly easy to
 port to Sandstorm. I think I changed three or four lines of code tops to

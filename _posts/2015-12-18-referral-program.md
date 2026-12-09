@@ -5,6 +5,8 @@ author: Asheesh Laroia
 authorUrl: https://github.com/paulproteus
 ---
 
+**Updated note: Sandstorm Oasis is no longer available. You can host your own version of Sandstorm.**
+
 The easiest way to enjoy Sandstorm is on our [managed hosting](https://oasis.sandstorm.io/).
 Now, when you invite your friends to the service, you'll get up to 30 GB
 of bonus storage as our way of saying thanks. When you share a grain with a
