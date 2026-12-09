@@ -90,5 +90,5 @@ Many users may never need these features. That's fine -- the basic sharing inter
 Sharing is a new feature and we still have lots of work to do on it, but the initial version is already live.
 If you want to try sharing but have not yet [set up your own server](https://docs.sandstorm.org/en/latest/install/), you can [use the demo](https://demo.sandstorm.io ).
 We've already enabled nontrivial permissions on GitWeb, Groove Basin, and Etherpad, and more app updates will be coming.
-Better yet, try [writing an app](https://github.com/sandstorm-org/sandstorm/wiki/Sandstorm-App-Developer-Handbook ) that takes avantage of the new features.
+Better yet, try [writing an app](https://docs.sandstorm.org/en/latest/developing/handbook/) that takes avantage of the new features.
 Enabling apps to easily support sharing is just one more way that Sandstorm makes [open source web apps viable](/news/2014-07-21-open-source-web-apps-require-federated-hosting.html ).

@@ -5,9 +5,9 @@ author: Jade Q Wang
 authorUrl: https://github.com/jadeqwang
 ---
 
-I'm excited to announce that starting today, pre-orders for Sandstorm managed hosting are now open. 
+**Updated note: Sandstorm Oasis is no longer available. You can host your own version of Sandstorm.**
 
-<div style="text-align: center"><a class="big-inline-button" href="https://sandstorm.io/preorder.html">Pre-order Managed Hosting &#187;</a></div>
+I'm excited to announce that starting today, pre-orders for Sandstorm managed hosting are now open.
 
 All pre-order customers will enjoy free access to the beta once it's ready, and beta invites will be distributed first-come-first-serve as capacity ramps up. Backers who pre-ordered Sandstorm hosting on Indiegogo will get beta access first, followed by the new pre-orders. Oh, and I'll also send you [some sand cat stickers](http://www.stickermule.com/user/1070634039/stickers) in thanks!
 

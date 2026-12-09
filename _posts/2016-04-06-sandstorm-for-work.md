@@ -6,6 +6,8 @@ authorUrl: https://github.com/kentonv
 imageUrl: https://sandstorm.org/news/images/sfw.png
 ---
 
+**Updated note: Sandstorm for Work is no longer available. These features are built into the software.**
+
 Sandstorm is a great way to run open source collaborative productivity apps like document editors, task managers, chat rooms, file sharing, and more (54 apps and growing), all in one place. Lots of people -- including us -- use Sandstorm every day as part of doing their jobs. For example, right now I am composing this blog post in [Dillinger](https://apps.sandstorm.org/app/fq057t4ek3yt96xsfje6c1wv61pkjkqm9hs1539x4jqxjwzdp7fh) running on [Sandstorm Oasis](https://oasis.sandstorm.io) (our hosting service), but many people choose to self-host Sandstorm on their own machines.
 
 <img style="float: right; width: 283px; height: 221px;" src="/images/business-ldap.png">

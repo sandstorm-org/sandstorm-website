@@ -19,7 +19,7 @@ or communicate with a mobile app.
 The process of porting an app to Sandstorm has also become better-documented
 and more reliable.
 The
-[Porting Guide](https://github.com/sandstorm-org/sandstorm/wiki/Porting-Guide)
+[Porting Guide](https://docs.sandstorm.org/en/latest/vagrant-spk/packaging-tutorial/)
 contains our collected wisdom on making an app work great under Sandstorm,
 including framework-specific advice to streamline the porting process.
 It mentions the tool that Kenton wrote last year --

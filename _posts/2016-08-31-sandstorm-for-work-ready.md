@@ -6,6 +6,8 @@ authorUrl: https://github.com/kentonv
 imageUrl: https://sandstorm.org/news/images/sfw.png
 ---
 
+**Updated note: Sandstorm for Work is no longer available. These features are built into the software.**
+
 Today, we're announcing that Sandstorm for Work is no longer in beta. Companies large and small -- ourselves included -- have been getting work done using Sandstorm for months. It's time for you to join us!
 
 ### What is Sandstorm for Work?
@@ -26,8 +28,6 @@ During the beta period we listened to your feedback on pricing, and we've decide
 2. For a limited time, we are offering an additional **50% off** if you choose annual billing.
 3. Free trials now last 60 days.
 
-<a class="linkbutton" href="https://sandstorm.io/get-feature-key">Get Sandstorm for Work &raquo;</a>
-
 ### Discounted and free keys
 
 We only think you should be paying for Sandstorm if it is helping you make money. To that end:
@@ -38,7 +38,7 @@ We only think you should be paying for Sandstorm if it is helping you make money
 * **Home users** can also receive Sandstorm for Work for free; if you run an LDAP or SAML server for your own family, then we want your Sandstorm server to be able to take advantage of it.
 * **Bulk discounts** are available for large organizations and resellers.
 
-If any of these situations describe you, [tell us about it](mailto:sales@sandstorm.io) and we'll set you up.
+If any of these situations describe you, tell us about it and we'll set you up.
 
 ### Core productivity suite
 
@@ -66,5 +66,3 @@ As always, once you've installed Sandstorm for Work, Sandstorm and apps will be 
 ### Still open source
 
 Sandstorm for Work is 100% open source software with a thriving community. That means it will never disappear or stop working. Read more in [our original announcement](/news/2016-04-06-sandstorm-for-work).
-
-<a class="linkbutton" href="https://sandstorm.io/get-feature-key">Get Sandstorm for Work &raquo;</a>
