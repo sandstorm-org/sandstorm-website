@@ -7,7 +7,7 @@ authorUrl: https://github.com/ocdtrekkie
 
 In October, [we announced](2026-10-13-a-new-era-for-sandstorm) our first new build of Sandstorm, noting that it was a release candidate. As of today, we are recommending server administrators migrate their Sandstorm servers to our branch.
 
-We've added [documentation](https://docs.sandstorm.org/en/latest/administering/migrate-from-io.md/) to help you along the way. The [migration script](https://install.sandstorm.org/migrate.sh) will do most of the work!
+We've added [documentation](https://docs.sandstorm.org/en/latest/administering/migrate-from-io/) to help you along the way. The [migration script](https://install.sandstorm.org/migrate.sh) will do most of the work!
 
 Special thanks
 ---
